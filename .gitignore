@@ -1,0 +1,28 @@
+# Gradle files
+.gradle/
+build/
+
+# Local configuration
+local.properties
+
+# Log files
+*.log
+
+# Android Studio
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+
+# Kotlin
+*.kotlin_module
+
+# Proguard
+proguard/
+
+# Generated files
+bin/
+gen/
+
+# Secrets (si tienes)
+*.keystore
